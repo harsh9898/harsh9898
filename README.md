@@ -18,7 +18,7 @@ Here are some ideas to get you started:
   Hi there 👋 I'm Harsh Kathiriya 👨‍💻
 </h1>
 
-🔭 I’m currently working as Data Scientist II at Big Analytixs.
+🔭 I’m currently working as Senior Data Engineer at Rysun Labs.
 🌱 I’m currently learning and developing LLM-based web apps where users can interact with them.
 
 ## Data Scientist II at <a href="https://www.biganalytixs.com/">Big Analytixs</a>
