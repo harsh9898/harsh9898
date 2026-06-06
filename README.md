@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 🔭 I’m currently working as Senior Data Engineer at Rysun Labs.
 🌱 I’m currently learning and developing LLM-based web apps where users can interact with them.
 
-## Data Scientist II at <a href="https://www.biganalytixs.com/">Big Analytixs</a>
+## Senior Data Engineer at <a href="https://www.rysun.com/">Rysun Labs</a>
 ## Computer Science Graduate Alumni at <a href="https://www.csus.edu/">CSUS</a>
 
 [![Linkedin: Harsh Kathiriya](https://img.shields.io/badge/-harshkathiriya-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/harsh-kathiriya-895b7b126/)](https://www.linkedin.com/in/harsh-kathiriya-895b7b126/)
