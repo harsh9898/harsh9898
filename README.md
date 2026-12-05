@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/harshkathiriya97/"><img src="https://img.shields.io/badge/LinkedIn-harshkathiriya97-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://landing.packtpub.com/data-engineering-newsletter-promo/"><img src="https://img.shields.io/badge/Newsletter-Data%20Engineering%20Byte-FF6719?style=flat-square&logo=substack&logoColor=white" alt="Data Engineering Byte"/></a>
+  <a href="https://insidedataengineering.substack.com/"><img src="https://img.shields.io/badge/Newsletter-Data%20Engineering%20Byte-FF6719?style=flat-square&logo=substack&logoColor=white" alt="Data Engineering Byte"/></a>
   <a href="https://sessionize.com/harsh-kathiriya/"><img src="https://img.shields.io/badge/Sessionize-Speaker%20profile-1AB394?style=flat-square" alt="Sessionize speaker profile"/></a>
   <a href="https://scholar.google.com/scholar?q=%22Harsh+Kathiriya%22"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
   <a href="https://github.com/harsh9898"><img src="https://img.shields.io/github/followers/harsh9898?label=Follow&style=flat-square&logo=github" alt="GitHub followers"/></a>
@@ -97,8 +97,13 @@ conference and want a talk on data platforms or AI agents, my talks and bio are 
 
 ## Writing and research
 
-- ✍️ **[Data Engineering Byte](https://landing.packtpub.com/data-engineering-newsletter-promo/)**: a data engineering newsletter with Packt.
-  Practical posts on pipelines, modeling, CDC and the real trade-offs behind tool choices.
+- ✍️ **[Data Engineering Byte](https://insidedataengineering.substack.com/)**, the data engineering newsletter published with Packt.
+  Recent articles I've written for it:
+  - [Your Kafka Consumer Group Is Bottlenecking Your AI Workers. Here's How Share Groups Fix It.](https://insidedataengineering.substack.com/p/your-kafka-consumer-group-is-bottlenecking) (Nov 2026)
+  - [Your RAG Pipeline Is Built on Stale Data. Here's How to Fix It with Delta Lake Change Data Feed](https://insidedataengineering.substack.com/p/your-rag-pipeline-is-built-on-stale) (Oct 2026)
+  - [Your Data Shouldn't Be Held Hostage by Your Compute Engine. Here's How Apache Iceberg Fixes It.](https://insidedataengineering.substack.com/p/your-data-shouldnt-be-held-hostage) (Sep 2026)
+  - [Why Your Snowflake Bill Keeps Doubling](https://insidedataengineering.substack.com/p/why-your-snowflake-bill-keeps-doubling)
+  - [Your Cloud Storage Account Is Not a File System. It's a Bottleneck.](https://insidedataengineering.substack.com/p/your-cloud-storage-account-is-not) (Jul 2026)
 - 📘 **Book:** *Big Data Science & Analytics*
 - 📄 **IEEE papers:**
   - *Evaluating Deep Learning Models for Customer Lifetime Value Forecasting Based on Hybrid DT and Naive Bayes Model*
@@ -146,7 +151,7 @@ Ask me about data, AI agents, or India's batting order.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/harshkathiriya97/">LinkedIn</a> ·
-  <a href="https://landing.packtpub.com/data-engineering-newsletter-promo/">Data Engineering Byte</a> ·
+  <a href="https://insidedataengineering.substack.com/">Data Engineering Byte</a> ·
   <a href="https://sessionize.com/harsh-kathiriya/">Sessionize</a> ·
   <a href="https://github.com/harsh9898/devfest-atl-2026-antigravity-agents">DevFest Atlanta 2026 demo</a>
 </p>
