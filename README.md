@@ -104,8 +104,15 @@ conference and want a talk on data platforms or AI agents, reach out on LinkedIn
 
 ## Certifications
 
-Microsoft Certified: Fabric Data Engineer Associate · Azure Data Engineer Associate, plus Azure Fundamentals, Data
-Fundamentals and AI Fundamentals · AWS Certified · SnowPro Certified
+- [Microsoft Certified: Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/)
+- [Microsoft Certified: Fabric Data Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/)
+- [Microsoft Certified: Azure Data Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-engineer/)
+- [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
+- [Microsoft Certified: Azure Data Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/)
+- [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
+- [AWS Certified](https://aws.amazon.com/certification/)
+- [SnowPro Certified](https://www.snowflake.com/certifications/)
+- 📚 In progress: [Claude Certified Architect – Foundations (CCA-F)](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
 
 ## Experience
 
