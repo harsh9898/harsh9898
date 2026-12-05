@@ -1,38 +1,142 @@
-### Hi there 👋
+<h1 align="center">Hi, I'm Harsh Kathiriya 👋</h1>
 
-<!--
-**harsh9898/harsh9898** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Senior Data Engineer at <a href="https://www.rysun.com/">Rysun Labs</a></b> · Book author · IEEE-published researcher · Speaker<br/>
+  I build data platforms, pipelines and AI agents that people actually use. Based in Florida.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/harshkathiriya97/"><img src="https://img.shields.io/badge/LinkedIn-harshkathiriya97-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://landing.packtpub.com/data-engineering-newsletter-promo/"><img src="https://img.shields.io/badge/Newsletter-Data%20Engineering%20Byte-FF6719?style=flat-square&logo=substack&logoColor=white" alt="Data Engineering Byte"/></a>
+  <a href="https://scholar.google.com/scholar?q=%22Harsh+Kathiriya%22"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+  <a href="https://github.com/harsh9898"><img src="https://img.shields.io/github/followers/harsh9898?label=Follow&style=flat-square&logo=github" alt="GitHub followers"/></a>
+  <img src="https://komarev.com/ghpvc/?username=harsh9898&style=flat-square&color=blue" alt="Profile views"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ... -->
+---
 
-<h1 align='center'>
-  Hi there 👋 I'm Harsh Kathiriya 👨‍💻
-</h1>
+## About me
 
-🔭 I’m currently working as Senior Data Engineer at Rysun Labs.
-🌱 I’m currently learning and developing LLM-based web apps where users can interact with them.
+I've spent the last five-plus years turning messy data into something a business can trust and act on. Today
+that mostly means designing cloud data platforms, building ELT and streaming pipelines, and lately, putting AI
+agents on top of well-modeled data so people can ask questions in plain English and get answers they can check.
 
-## Senior Data Engineer at <a href="https://www.rysun.com/">Rysun Labs</a>
-## Computer Science Graduate Alumni at <a href="https://www.csus.edu/">CSUS</a>
+Before data engineering I came up through data science and big data, so I still think about the whole path:
+how data lands, how it's modeled, who uses it, and what happens when something breaks at 2 AM.
 
-[![Linkedin: Harsh Kathiriya](https://img.shields.io/badge/-harshkathiriya-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/harsh-kathiriya-895b7b126/)](https://www.linkedin.com/in/harsh-kathiriya-895b7b126/)
-[![GitHub Harsh Kathiriya](https://img.shields.io/github/followers/harsh9898?label=follow&style=social)](https://github.com./harsh9898)
-![visitors](https://visitor-badge.glitch.me/badge?page_id=harsh9898.visitor-badge)
-[![Resume](https://img.shields.io/badge/Resume-Download-brightgreen)](https://drive.google.com/file/d/18w856Ttr8zLId_FSZl9sHzyyanKy9iRB/view?usp=sharing)
+## What I do as a Senior Data Engineer
 
+At **Rysun Labs** (April 2025 to now) I work with clients on their data platforms end to end:
 
-## About Me
-I lead and maitain the product development of Big Analytixs modules, a platform that helps utilities optimize their energy consumption and efficiency using data science and machine learning. I work with a team of engineers to identify and prioritize product upgrade requirements, define the roadmap, and deliver products that align with organizational goals. I also contribute to product staffing requirements and participate in screening and interviewing candidates for data science and data engineer roles. Apart from that, I lead the product development of Big Analytixs modules, a platform that helps utilities optimize their energy consumption and efficiency using data science and machine learning. I work with a team of engineers to identify and prioritize product upgrade requirements, define the roadmap, and deliver products that align with organizational goals. I also contribute to product staffing requirements and participate in screening and interviewing candidates for data science and data engineer roles. Apart from that, I have obtained certifications in four Azure cloud courses covering Azure Fundamentals, Data Fundamentals, AI Fundamentals, and Data Engineer Associate.
+- **Architecture.** Design modern data platforms and implementation blueprints: ingestion, layered modeling
+  (raw, staging, marts), governance and BI. Mostly Snowflake, dbt and Microsoft Fabric, with Azure, AWS and GCP underneath.
+- **Pipelines.** Build batch and near-real-time pipelines, including change data capture from operational
+  Postgres and MySQL databases into the warehouse, and keep them reliable with tests, monitoring and alerts.
+- **Self-healing pipelines.** Design monitoring and auto-remediation for pipelines on Microsoft Fabric, so common
+  failures get fixed or routed to the right person without someone digging through logs.
+- **AI on data.** Build data agents and LLM apps on top of a governed consumption layer, including a
+  conversational analytics agent in Snowflake that executives use for ad-hoc questions.
+- **Data federation and lakehouse work.** Proofs of concept with Starburst, Databricks and zero-copy patterns
+  for teams that need to query data where it lives.
+- **Practice and people.** Help shape our data practice, write solution proposals, and interview candidates for
+  data engineering and forward-deployed engineering roles.
 
-I have a strong background in Big Data, data science, machine learning, Python, R, which I developed during my master's degree in computer science from California State University-Sacramento. I have also demonstrated my proficiency and passion for solving real-world problems with data and technology by winning multiple hackathons and certifications, including SacHacks 2020, Google Hash Code Competition, and ShellHacks 2020. I am always eager to learn new tools and techniques to enhance my product management and data science skills.
+## Tools I use day to day
 
+**Warehouses and lakehouses**<br/>
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![Starburst / Trino](https://img.shields.io/badge/Starburst%20%2F%20Trino-DD00A1?style=flat-square&logo=trino&logoColor=white)
 
+**Transformation, ingestion and orchestration**<br/>
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Fivetran](https://img.shields.io/badge/Fivetran-0073FF?style=flat-square&logo=fivetran&logoColor=white)
+![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka%20%2B%20Debezium-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+
+**Processing and languages**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Spark%20%2F%20PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Hadoop / Hive](https://img.shields.io/badge/Hadoop%20%2F%20Hive-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
+
+**Cloud**<br/>
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+**AI and apps**<br/>
+![Gemini](https://img.shields.io/badge/Gemini%20%26%20AI%20Studio-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20%26%20Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Snowflake Cortex](https://img.shields.io/badge/Snowflake%20Cortex-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**BI**<br/>
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Superset](https://img.shields.io/badge/Apache%20Superset-20A6C9?style=flat-square&logo=apache&logoColor=white)
+
+## Speaking and community
+
+| When | What |
+|---|---|
+| Dec 2026 | **Speaker, Google DevFest Miami 2026.** *Data lineage for AI art: tracking where every AI-generated piece came from* |
+| Nov 2026 | **Technical mentor, DevFest Florida Hackathon** (Orlando), Data for Good track with DataKind challenges |
+| Oct 2026 | **Speaker, Google DevFest Atlanta 2026.** *Unleashing Autonomous Agents: Building with Google AI Studio and the Antigravity Harness* · [code and slides](https://github.com/harsh9898/devfest-atl-2026-antigravity-agents) |
+| 2026 | **Judge**, ShellHacks 2026 and NASA Space Apps Challenge 2026 |
+| Ongoing | **IEEE member**, volunteer with the IEEE Miami Section |
+
+I also answer questions in the Snowflake, dbt and Microsoft Fabric communities. If you run a meetup or
+conference and want a talk on data platforms or AI agents, reach out on LinkedIn.
+
+## Writing and research
+
+- ✍️ **[Data Engineering Byte](https://landing.packtpub.com/data-engineering-newsletter-promo/)**: a data engineering newsletter with Packt.
+  Practical posts on pipelines, modeling, CDC and the real trade-offs behind tool choices.
+- 📘 **Book:** *Big Data Science & Analytics*
+- 📄 **IEEE papers:**
+  - *Evaluating Deep Learning Models for Customer Lifetime Value Forecasting Based on Hybrid DT and Naive Bayes Model*
+  - *Predicting Financial Market Movements Through Time Series Analysis and Advanced Machine Learning Algorithms*
+
+## Certifications
+
+Microsoft Certified: Fabric Data Engineer Associate · Azure Data Engineer Associate, plus Azure Fundamentals, Data
+Fundamentals and AI Fundamentals · AWS Certified · SnowPro Certified
+
+## Experience
+
+| Role | Company | When |
+|---|---|---|
+| Senior Data Engineer | Rysun Labs | Apr 2025 to now |
+| Data Scientist II, Cloud Solutions, ML and Product | Big Analytixs (Atlanta) | May 2022 to May 2025 |
+| Data Scientist, Big Data and ML | Big Analytixs | Aug 2021 to Jun 2022 |
+| Big Data Developer Intern (Spark, Hadoop, Hive) | Big Analytixs | Feb 2021 to Aug 2021 |
+| Graduate Teaching Assistant | Sacramento State | Feb 2021 to Jul 2021 |
+| Software Engineer Intern, ML and AI | Fanalyze | Jun 2020 to Aug 2020 |
+| Machine Learning Research Intern | Physical Research Laboratory (India) | Feb 2019 to May 2019 |
+
+A few things I'm proud of from Big Analytixs: a Kafka + Debezium CDC pipeline from MySQL to Azure Data Lake that
+cut cost and time about 5x, a 3 TB Spark workload brought down from weeks to about 8 hours, and NLP work on
+unstructured data that saved a client around $500K a year.
+
+**Education:** M.S. Computer Science, California State University, Sacramento (2021) · B.Tech Computer
+Engineering, Indus University, Ahmedabad (2019)
+
+**Hackathons:** winner at SacHacks 2020, SacHacks 2021 and ShellHacks 2020, plus Google Hash Code.
+
+## Outside of work
+
+I cook a lot, play pickleball, cricket, table tennis and volleyball, and follow every cricket series I can.
+Ask me about data, AI agents, or India's batting order.
+
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/harshkathiriya97/">LinkedIn</a> ·
+  <a href="https://landing.packtpub.com/data-engineering-newsletter-promo/">Data Engineering Byte</a> ·
+  <a href="https://github.com/harsh9898/devfest-atl-2026-antigravity-agents">DevFest Atlanta 2026 demo</a>
+</p>
