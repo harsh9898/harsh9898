@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/harshkathiriya97/"><img src="https://img.shields.io/badge/LinkedIn-harshkathiriya97-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://landing.packtpub.com/data-engineering-newsletter-promo/"><img src="https://img.shields.io/badge/Newsletter-Data%20Engineering%20Byte-FF6719?style=flat-square&logo=substack&logoColor=white" alt="Data Engineering Byte"/></a>
+  <a href="https://sessionize.com/harsh-kathiriya/"><img src="https://img.shields.io/badge/Sessionize-Speaker%20profile-1AB394?style=flat-square" alt="Sessionize speaker profile"/></a>
   <a href="https://scholar.google.com/scholar?q=%22Harsh+Kathiriya%22"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
   <a href="https://github.com/harsh9898"><img src="https://img.shields.io/github/followers/harsh9898?label=Follow&style=flat-square&logo=github" alt="GitHub followers"/></a>
   <img src="https://komarev.com/ghpvc/?username=harsh9898&style=flat-square&color=blue" alt="Profile views"/>
@@ -91,7 +92,8 @@ At **Rysun Labs** (April 2025 to now) I work with clients on their data platform
 | Ongoing | **IEEE member**, volunteer with the IEEE Miami Section |
 
 I also answer questions in the Snowflake, dbt and Microsoft Fabric communities. If you run a meetup or
-conference and want a talk on data platforms or AI agents, reach out on LinkedIn.
+conference and want a talk on data platforms or AI agents, my talks and bio are on
+[Sessionize](https://sessionize.com/harsh-kathiriya/), or reach out on LinkedIn.
 
 ## Writing and research
 
@@ -110,8 +112,8 @@ conference and want a talk on data platforms or AI agents, reach out on LinkedIn
 - [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
 - [Microsoft Certified: Azure Data Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/)
 - [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
-- [AWS Certified](https://aws.amazon.com/certification/)
-- [SnowPro Certified](https://www.snowflake.com/certifications/)
+- [AWS Certified Solutions Architect – Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
+- [SnowPro Core Certification](https://learn.snowflake.com/en/certifications/snowpro-core/)
 - 📚 In progress: [Claude Certified Architect – Foundations (CCA-F)](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
 
 ## Experience
@@ -145,5 +147,6 @@ Ask me about data, AI agents, or India's batting order.
 <p align="center">
   <a href="https://www.linkedin.com/in/harshkathiriya97/">LinkedIn</a> ·
   <a href="https://landing.packtpub.com/data-engineering-newsletter-promo/">Data Engineering Byte</a> ·
+  <a href="https://sessionize.com/harsh-kathiriya/">Sessionize</a> ·
   <a href="https://github.com/harsh9898/devfest-atl-2026-antigravity-agents">DevFest Atlanta 2026 demo</a>
 </p>
